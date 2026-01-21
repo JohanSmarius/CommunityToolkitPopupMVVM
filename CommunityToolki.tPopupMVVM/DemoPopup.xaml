@@ -1,0 +1,24 @@
+<toolkit:Popup 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+    xmlns:viewModels="clr-namespace:CommunityToolkitPopupMVVM.ViewModels"
+    x:Class="CommunityToolkitPopupMVVM.DemoPopup"
+    x:DataType="viewModels1:PopupViewModel"
+    xmlns:system="clr-namespace:System;assembly=System.Runtime"
+    xmlns:viewModels1="clr-namespace:CommunityToolkitPopupMVVM.ViewModels">
+
+    <Border BackgroundColor="White" HeightRequest="500">
+        <VerticalStackLayout>
+
+            <Label Text="Naam" TextColor="Black" />
+            <Label Text="{Binding Name}" TextColor="Black" />
+            <Editor Text="{Binding Name, Mode=TwoWay}" TextColor="Black" />
+
+            <Button Text="Close Popup" Command="{Binding CloseCommand}" /> 
+
+        </VerticalStackLayout>
+
+
+    </Border>
+</toolkit:Popup>
